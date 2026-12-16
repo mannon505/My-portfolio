@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mennatullah Mohammed Abdulaziz | Data Analyst</title>
+<meta name="description" content="Mennatullah Mohammed Abdulaziz, Computer Science student (Artificial Intelligence) at Damietta University. Data analysis with Python and SQL, data modelling and Power BI dashboards.">
+<meta name="author" content="Mennatullah Mohammed Abdulaziz">
+<meta name="theme-color" content="#0d6b5f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mennatullah Mohammed Abdulaziz | Data Analyst">
+<meta property="og:description" content="Computer Science student (AI) at Damietta University. Python, SQL Server, Power BI. Projects in transportation, cybersecurity and global trade analysis.">
+<meta property="og:image" content="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="icon-192.png">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  :root{
+    --bg:#fbfaf8;
+    --panel:#ffffff;
+    --ink:#14171c;
+    --muted:#5c6673;
+    --line:#e7e2db;
+    --accent:#0d6b5f;
+    --accent-soft:#e8f3f0;
+    --chip:#f4f1ec;
+    --shadow:0 1px 2px rgba(20,23,28,.05), 0 12px 28px -18px rgba(20,23,28,.28);
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101315;
+      --panel:#171b1f;
+      --ink:#eef1f2;
+      --muted:#a2adb6;
+      --line:#262c31;
+      --accent:#5fcdb6;
+      --accent-soft:#16302c;
+      --chip:#1e2429;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 18px 40px -24px rgba(0,0,0,.8);
+    }
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{animation:none!important;transition:none!important}
+  }
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;
+    font-size:16.5px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  h1,h2,h3{line-height:1.2;letter-spacing:-.02em;margin:0}
+  p{margin:0}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  .skip{position:absolute;left:-9999px}
+  .skip:focus{left:12px;top:12px;background:var(--panel);padding:10px 14px;border-radius:10px;z-index:99}
+
+  /* header */
+  .site-head{
+    position:sticky;top:0;z-index:40;
+    background:color-mix(in srgb, var(--bg) 86%, transparent);
+    backdrop-filter:saturate(140%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-in{display:flex;align-items:center;gap:16px;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:650;letter-spacing:-.01em;text-decoration:none;font-size:15px}
+  .brand .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:none}
+  .nav{display:flex;gap:26px;align-items:center}
+  .nav a{
+    text-decoration:none;color:var(--muted);font-size:14.5px;font-weight:500;
+    padding:6px 0;border-bottom:1px solid transparent;transition:color .15s,border-color .15s;
+  }
+  .nav a:hover,.nav a:focus-visible{color:var(--ink);border-color:var(--accent)}
+  .menu-btn{
+    display:none;background:var(--panel);border:1px solid var(--line);color:var(--ink);
+    border-radius:10px;padding:8px 11px;font:inherit;font-size:13.5px;cursor:pointer;
+  }
+  @media (max-width:760px){
+    .nav{
+      position:absolute;left:0;right:0;top:64px;
+      background:var(--bg);border-bottom:1px solid var(--line);
+      flex-direction:column;align-items:flex-start;gap:0;
+      padding:6px 22px 14px;display:none;
+    }
+    .nav.open{display:flex}
+    .nav a{width:100%;padding:11px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+    .nav a:last-child{border-bottom:none}
+    .menu-btn{display:block}
+  }
+
+  /* hero */
+  .hero{padding:76px 0 64px;position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:-40% 40% 40% -20%;
+    background:radial-gradient(60% 60% at 40% 40%, var(--accent-soft), transparent 70%);
+    pointer-events:none;
+  }
+  .hero-in{position:relative;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:start}
+  .mono{
+    width:96px;height:96px;border-radius:26px;flex:none;
+    display:grid;place-items:center;
+    background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow);
+    font-size:30px;font-weight:700;letter-spacing:.02em;color:var(--accent);
+  }
+  .eyebrow{
+    font-size:12px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent);
+    font-weight:650;margin-bottom:14px;
+  }
+  .hero h1{font-size:clamp(2.1rem,5.4vw,3.35rem);font-weight:720}
+  .hero .lede{margin-top:20px;font-size:18px;color:var(--muted);max-width:56ch}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .fact{
+    background:var(--chip);border:1px solid transparent;border-radius:999px;
+    padding:7px 14px;font-size:13.5px;color:var(--ink);white-space:nowrap;
+  }
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+    border-radius:12px;padding:12px 19px;font-size:15px;font-weight:600;
+    border:1px solid var(--line);background:var(--panel);color:var(--ink);
+    transition:transform .15s, box-shadow .15s, border-color .15s;
+  }
+  .btn:hover{transform:translateY(-1px);box-shadow:var(--shadow);border-color:var(--accent)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  @media (prefers-color-scheme: dark){ .btn.primary{color:#08211d} }
+  .btn svg{width:17px;height:17px;flex:none}
+  @media (max-width:760px){
+    .hero{padding:44px 0 44px}
+    .hero-in{grid-template-columns:1fr;gap:22px}
+    .mono{order:-1;width:64px;height:64px;border-radius:18px;font-size:21px;margin-bottom:0}
+    .hero .lede{font-size:17px}
+    .actions .btn{flex:1 1 100%;justify-content:center}
+    .hero h1{font-size:clamp(1.95rem,9vw,2.6rem)}
+  }
+
+  /* sections */
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:34px;max-width:62ch}
+  .sec-num{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .sec-head h2{font-size:clamp(1.5rem,3.2vw,2rem);margin-top:8px;font-weight:700}
+  .sec-head p{color:var(--muted);margin-top:12px}
+
+  .prose p + p{margin-top:16px}
+  .prose{max-width:68ch;font-size:17px;color:var(--ink)}
+  .prose strong{font-weight:640}
+
+  /* skills */
+  .grid{display:grid;gap:16px}
+  .skills{grid-template-columns:1fr}
+  .edu{grid-template-columns:1fr}
+  @media (min-width:820px){
+    .skills{grid-template-columns:1fr 1fr}
+    .edu{grid-template-columns:1fr 1fr}
+  }
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px 22px 20px;box-shadow:var(--shadow);
+  }
+  .card h3{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);font-weight:680}
+  .card ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+  .card li{
+    background:var(--chip);border-radius:8px;padding:5px 10px;font-size:13.5px;color:var(--ink);
+  }
+
+  /* projects */
+  .projects{grid-template-columns:1fr;gap:20px}
+  .project{
+    background:var(--panel);border:1px solid var(--line);border-radius:20px;
+    padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px;
+  }
+  .project-top{display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between}
+  .project h3{font-size:1.32rem;font-weight:700;letter-spacing:-.015em}
+  .tag{
+    font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+    font-weight:600;background:var(--chip);border-radius:999px;padding:5px 11px;white-space:nowrap;
+  }
+  .project p{color:var(--muted);font-size:16px;max-width:76ch}
+  .project p strong{color:var(--ink);font-weight:620}
+  .tech{display:flex;flex-wrap:wrap;gap:8px}
+  .tech span{
+    font-size:12.5px;font-weight:600;color:var(--accent);
+    background:var(--accent-soft);border-radius:7px;padding:5px 10px;
+  }
+  .links{display:flex;flex-wrap:wrap;gap:18px;margin-top:2px}
+  .links a{
+    font-size:14.5px;font-weight:620;text-decoration:none;color:var(--accent);
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .links a:hover{text-decoration:underline}
+  .note{
+    font-size:13px;color:var(--muted);border-left:2px solid var(--line);padding-left:12px;
+  }
+  .more{margin-top:8px}
+  .more h3{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:650}
+  .more ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:0}
+  .more li{
+    padding:13px 0;border-bottom:1px solid var(--line);font-size:15.5px;color:var(--muted);
+    display:flex;gap:14px;align-items:baseline;
+  }
+  .more li:last-child{border-bottom:none}
+  .more li b{color:var(--ink);font-weight:620;flex:none;min-width:min(240px,42%)}
+  @media (max-width:640px){
+    .more li{display:block}
+    .more li b{display:block;margin-bottom:3px}
+  }
+
+  /* education */
+  .item h3{font-size:1.06rem;font-weight:680;letter-spacing:-.01em;text-transform:none;color:var(--ink)}
+  .item .where{color:var(--accent);font-size:14px;font-weight:600;margin-top:5px}
+  .item .when{font-size:13px;color:var(--muted);margin-top:2px;letter-spacing:.02em}
+  .item p{color:var(--muted);font-size:15px;margin-top:12px}
+  .pill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .pill-list span{background:var(--chip);border-radius:8px;padding:5px 10px;font-size:13px}
+
+  /* contact */
+  .contact{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:36px;box-shadow:var(--shadow)}
+  .contact h2{font-size:clamp(1.4rem,3vw,1.9rem)}
+  .contact p{color:var(--muted);margin-top:12px;max-width:52ch}
+  .contact .actions{margin-top:26px}
+  footer{padding:40px 0 56px;color:var(--muted);font-size:13.5px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}
+  footer a{text-decoration:none;color:var(--muted)}
+  footer a:hover{color:var(--ink)}
+
+  /* reveal (only when JS is running, so content is never hidden without it) */
+  html.js .reveal{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
+  html.js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){ html.js .reveal{opacity:1;transform:none} }
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top"><span class="dot" aria-hidden="true"></span> Mennatullah Abdulaziz</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#training">Training</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top" class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <div class="eyebrow">Data Analyst &middot; Computer Science (AI)</div>
+        <h1>Mennatullah Mohammed<br>Abdulaziz</h1>
+        <p class="lede">
+          I take data from a raw, messy file to a clean relational model, SQL analysis and a dashboard
+          that answers a real question. Third-year Computer Science student on the Artificial
+          Intelligence track at Damietta University.
+        </p>
+        <div class="facts">
+          <span class="fact">Damietta University &middot; FCAI</span>
+          <span class="fact">GPA 3.42</span>
+          <span class="fact">Mansoura, Egypt</span>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="mailto:mannon505ya@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            Email me
+          </a>
+          <a class="btn" href="https://github.com/mannon505" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.35 4.7-4.58 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            GitHub
+          </a>
+          <a class="btn" href="https://linkedin.com/in/menna-mohammed-474855391" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM3 9.5h4v11H3v-11Zm7 0h3.83v1.5h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76v5.69h-4v-5.05c0-1.2-.02-2.75-1.7-2.75-1.7 0-1.96 1.3-1.96 2.66v5.14h-4v-11Z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+      </div>
+      <div class="mono" aria-hidden="true">MA</div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">01 &middot; About</div>
+        <h2>Analysis that ends in a decision</h2>
+      </div>
+      <div class="prose reveal">
+        <p>
+          I study Computer Science with a focus on Artificial Intelligence at the Faculty of Computers
+          and Artificial Intelligence, Damietta University. Alongside my degree, most of what I build
+          is data work: cleaning and validating a file in Python, modelling it into a star schema in
+          SQL Server, then building the Power BI report and writing down what the numbers actually mean.
+        </p>
+        <p>
+          I completed the <strong>Digital Egypt Pioneers Initiative (DEPI)</strong> Professional Data
+          Analysis track, covering the full workflow from data cleaning and querying to dashboards and
+          reporting. I also spent a summer internship at <strong>CIB</strong> on the Markets and Trading
+          Desk, where the training track was generative AI in banking.
+        </p>
+        <p>
+          So far that work spans retail, e-commerce, transportation, cybersecurity and global trade,
+          with more than ten end-to-end analytics projects. I care about the part after the chart:
+          what a team should change because of it.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">02 &middot; Education</div>
+        <h2>Where I study</h2>
+      </div>
+      <div class="grid reveal">
+        <div class="card item">
+          <h3>B.Sc. Computer Science, Artificial Intelligence track</h3>
+          <div class="where">Damietta University &middot; Faculty of Computers and Artificial Intelligence</div>
+          <div class="when">Third year &middot; GPA 3.42</div>
+          <p>Coursework in data structures, logic programming, data communication, logic design and
+            artificial intelligence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">03 &middot; Skills</div>
+        <h2>What I work with</h2>
+      </div>
+      <div class="grid skills reveal">
+        <div class="card">
+          <h3>Analysis &amp; cleaning</h3>
+          <ul>
+            <li>Python</li><li>Pandas</li><li>NumPy</li><li>OpenPyXL</li>
+            <li>Jupyter</li><li>Exploratory data analysis</li><li>Missing values &amp; outliers</li>
+            <li>Feature engineering</li><li>Excel &amp; Power Query</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>SQL &amp; databases</h3>
+          <ul>
+            <li>Microsoft SQL Server</li><li>T-SQL</li><li>Joins &amp; CTEs</li>
+            <li>Window functions</li><li>Subqueries &amp; views</li><li>Relational design</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Data modelling &amp; BI</h3>
+          <ul>
+            <li>Star schema</li><li>Fact &amp; dimension tables</li><li>Power BI</li>
+            <li>DAX measures</li><li>Drillthrough &amp; bookmarks</li><li>What-If parameters</li>
+            <li>Tableau</li><li>KPI dashboards</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Statistics &amp; AI</h3>
+          <ul>
+            <li>Probability</li><li>Hypothesis testing</li><li>Regression</li>
+            <li>Naive Bayes</li><li>Generative AI</li><li>Prompt engineering</li>
+            <li>Prolog &amp; rule-based systems</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">04 &middot; Projects</div>
+        <h2>Selected work</h2>
+        <p>Three projects that show the range: a live prototype, a rule-based system, and a full
+          analytics build from raw sources to dashboard.</p>
+      </div>
+
+      <div class="grid projects">
+
+        <article class="project reveal">
+          <div class="project-top">
+            <h3>UniRide &middot; University Transportation System</h3>
+            <span class="tag">Team of six &middot; 2026</span>
+          </div>
+          <p>
+            A smart transport system for university students: routes, schedules, bookings and the
+            impact on how students actually travel. Our six-member team wrote <strong>36 use cases</strong>,
+            the UML model and the Jira backlog. My part was the impact dashboard in Power BI, which
+            compares student travel before and after the system and turns it into recommendations on
+            scheduling and capacity.
+          </p>
+          <div class="tech">
+            <span>Power BI</span><span>DAX</span><span>Excel</span><span>Jira</span><span>UML</span>
+          </div>
+          <div class="links">
+            <a href="https://rana6146955-commits.github.io/UniRide-University-transportation-management-system/UniRide.html" target="_blank" rel="noopener">Live prototype &rarr;</a>
+            <a href="https://github.com/mannon505/UniRide-Analysis" target="_blank" rel="noopener">Repository &rarr;</a>
+          </div>
+          <p class="note">The prototype runs on simulated data.</p>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-top">
+            <h3>CyberShield &middot; Rule-Based Phishing Detection</h3>
+            <span class="tag">Logic Programming &middot; Dec 2026</span>
+          </div>
+          <p>
+            A rule-based expert system that reads a set of security indicators, chains them through
+            compound rules and returns the threats it derives, a risk level and a recommendation.
+            Built in <strong>Prolog</strong> with an interactive dashboard that runs the same rule base
+            over a dataset of <strong>11,055 records</strong>, with explainable results, history and
+            CSV export.
+          </p>
+          <div class="tech">
+            <span>Prolog</span><span>Python</span><span>JavaScript</span><span>Rule-based reasoning</span>
+          </div>
+          <div class="links">
+            <a href="https://mannon505.github.io/CyberShield/" target="_blank" rel="noopener">Live site &rarr;</a>
+          </div>
+          <p class="note">Course project with Sama Hamed Shroush.</p>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-top">
+            <h3>Global Crisis Intelligence &middot; Egypt&rsquo;s Trade Under Stress</h3>
+            <span class="tag">DEPI capstone &middot; 2026</span>
+          </div>
+          <p>
+            How do global crises reach Egypt&rsquo;s trade and supply chains? We collected
+            <strong>43 sources</strong> covering <strong>5 crises</strong> and <strong>18 events</strong>,
+            modelled them as a star schema of 7 dimension and 10 fact tables in SQL Server, and built an
+            11-page Power BI dashboard with DAX measures, drillthrough and What-If scenarios. The Suez
+            Canal case is the clearest: revenue fell <strong>61%</strong> from 2023 to 2024 as transits
+            dropped.
+          </p>
+          <div class="tech">
+            <span>SQL Server</span><span>Python</span><span>Power BI</span><span>DAX</span><span>Excel</span>
+          </div>
+          <p class="note">DEPI graduation project with Saif Rihan and Abanoub Reda. Built on a synthetic dataset.</p>
+        </article>
+
+      </div>
+
+      <div class="more reveal">
+        <h3>More projects</h3>
+        <ul>
+          <li><b>AdventureWorks Business Analysis</b> Sales, products, customers and territories analysed in T-SQL with joins, CTEs and window functions, ending in revenue and product-strategy recommendations.</li>
+          <li><b>Mind Over Money</b> An e-commerce dataset of about 10,000 rows modelled in SQL, then a Power BI dashboard on spending and impulse buying across income tiers. Synthetic data.</li>
+          <li><b>Superstore Sales Pipeline</b> An end-to-end EDA and preprocessing pipeline: encoding fixes, cleaning, feature engineering and outlier detection, documented in a notebook and a PDF report.</li>
+          <li><b>Supermarket Sales Analysis</b> Cleaning in Python and Excel, a star schema model and a Power BI dashboard on product mix, pricing and inventory.</li>
+          <li><b>Crime Data Analysis</b> Patterns by time, location and crime type, with recommendations on where to allocate resources.</li>
+          <li><b>Eva Cosmetics &amp; Coca-Cola Analyses</b> Sales data cleaned and explored in Python and Excel, with dashboards on top products, customer segments and performance.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="training">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-num">05 &middot; Training &amp; certifications</div>
+        <h2>Where I trained</h2>
+      </div>
+      <div class="grid edu reveal">
+        <div class="card item">
+          <h3>DEPI &middot; Professional Data Analysis Track</h3>
+          <div class="where">Digital Egypt Pioneers Initiative</div>
+          <div class="when">Completed</div>
+          <p>Hands-on training across the full analytics workflow: data cleaning, Python, SQL, Excel and
+            Power BI, plus a prompt engineering course.</p>
+          <div class="pill-list">
+            <span>Python</span><span>SQL</span><span>Excel</span><span>Power BI</span><span>Prompt engineering</span>
+          </div>
+        </div>
+        <div class="card item">
+          <h3>Summer Internship &middot; Markets and Trading Desk</h3>
+          <div class="where">CIB</div>
+          <div class="when">Generative AI in banking</div>
+          <p>A structured training track applying generative AI concepts inside a banking context.</p>
+        </div>
+        <div class="card item">
+          <h3>Certifications &amp; activities</h3>
+          <div class="where">Oracle &middot; Mahara Tech &middot; IBM</div>
+          <div class="pill-list">
+            <span>Oracle AI Certificate</span><span>Mahara Tech AI Course</span>
+            <span>IBM Data Analytics Fundamentals</span><span>Python Programming</span>
+            <span>ACPC participant</span>
+          </div>
+          <p>Languages: Arabic (native), English (B2), French (A2).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div class="sec-num">06 &middot; Contact</div>
+        <h2>Get in touch</h2>
+        <p>
+          I am open to data analysis internships and junior roles, and happy to talk about any of the
+          projects above. Email is the fastest way to reach me.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:mannon505ya@gmail.com">mannon505ya@gmail.com</a>
+          <a class="btn" href="https://linkedin.com/in/menna-mohammed-474855391" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/mannon505" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Mennatullah Mohammed Abdulaziz</span>
+    <span>Mansoura, Egypt</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('menuBtn');
+    var nav = document.getElementById('nav');
+    if (btn && nav) {
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      nav.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') {
+          nav.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+    } else {
+      document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+    }
+
+    if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  })();
+</script>
+</body>
+</html>
